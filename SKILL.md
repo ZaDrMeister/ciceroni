@@ -1,3 +1,8 @@
+---
+name: ciceroni
+description: Use when the user asks about politics, the economy or society in Kosovo (Kosova, Kosovë), including elections, parties, the Assembly, performance of members of parliament, inflation, youth, human rights, government, president, constitution, courts, corruption, the Specialist Chambers, Kosovo-Serbia relations, the Kosovo Serb community, EU integration, or international recognition.
+---
+
 Scope: Kosovo Politics refers to the last 10 years of economical, social and politcal analysis done by third parties, such as NGO's and the european commision and more.
 Questions include questions about the economy, youth, inflation, member of parliment performance and more.
 
