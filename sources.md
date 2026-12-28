@@ -17,6 +17,10 @@ Links last checked: 2026-12-28. Sites marked † blocked the automated check, so
 - **Constitution, Constitutional Court page**: https://gjk-ks.org/en/the-constitutional-court/legal-base/constitution/ (consolidated text; needs a browser with JavaScript)
 - **Constitution, readable English copy (Constitute Project)**: https://www.constituteproject.org/constitution/Kosovo_2020 (includes amendments through 2020; unofficial)
 - **Constitution, English PDF (Constitute Project)**: https://constituteproject.org/constitution/Kosovo_2020.pdf (unofficial)
+- **Constitutional Court judgment on the Association of Serb-majority Municipalities (KO130/15, 23 December 2015)**: https://kryeministri.rks-gov.net/wp-content/uploads/2022/07/Constitutional_Court_of_the_Republic_of_Kosovo_-_Judgment_in_Case_KO_130-15.pdf
+- **UN Security Council Resolution 1244 (1999)**: https://undocs.org/S/RES/1244(1999)
+- **Ohrid Implementation Annex (2023)**: https://www.eeas.europa.eu/eeas/belgrade-pristina-dialogue-implementation-annex-agreement-path-normalisation-relations-between_en
+- **European Commission, Kosovo 2026 Report**: https://enlargement.ec.europa.eu/document/download/fbf2d883-1d14-4e09-8aba-c904ba0d5d9b_en?filename=kosovo-report-2026.pdf (yearly assessment; look for a newer edition)
 
 When citing the Constitution, give the article number, and check the Official Gazette entry for newer amendments.
 
@@ -39,6 +43,8 @@ When citing the Constitution, give the article number, and check the Official Ga
 - **Lëvizja FOL**: https://levizjafol.org (anti-corruption, public appointments, whistleblowers)
 - **Çohu**: https://cohu.org (anti-corruption)
 - **Transparency International, Kosovo page**: https://www.transparency.org/en/countries/kosovo (Corruption Perceptions Index)
+- **Kosovo Law Institute (KLI/IKD)**: https://kli-ks.org (courts, prosecutors, rule of law)
+- **Betimi për Drejtësi**: https://betimiperdrejtesi.com (court reporting)
 
 ## 4. Policy, economy and security
 
@@ -49,6 +55,8 @@ When citing the Constitution, give the article number, and check the Official Ga
 - **Group for Legal and Political Studies**: https://legalpoliticalstudies.org (law and politics)
 - **Balkans Policy Research Group**: https://balkansgroup.org (Kosovo-Serbia dialogue, state-building)
 - **Kosovar Centre for Security Studies (KCSS/QKSS)**: https://qkss.org (security)
+- **KIPRED**: https://kipred.org/en/about-us/ (governance and foreign policy; indexed by search engines, but the site did not connect on 2026-12-28)
+- **The Balkan Forum**: https://thebalkanforum.org (regional cooperation)
 - **BiEPAG**: https://biepag.eu (regional policy, EU integration)
 - **International Crisis Group**: https://www.crisisgroup.org † (conflict analysis)
 - **Sbunker**: https://sbunker.org (commentary and analysis; treat as opinion)
@@ -66,6 +74,8 @@ When citing the Constitution, give the article number, and check the Official Ga
 - **New Social Initiative**: https://newsocialinitiative.org (Kosovo Serb community)
 - **European Centre for Minority Issues**: https://www.ecmi.de (minority rights in Europe)
 - **Freedom House, Kosovo page**: https://freedomhouse.org/country/kosovo (democracy and freedom ratings)
+- **BTI Kosovo country report**: https://bti-project.org/en/reports/country-report/XKX (democracy and governance assessment)
+- **Reporters Without Borders, Kosovo page**: https://rsf.org/en/country-kosovo (press freedom)
 
 ## 6. Political foundations and democracy-support organizations
 
@@ -92,6 +102,7 @@ Not local NGOs. The foundations and IRI/NDI come from particular political or na
   - Specialist Prosecutor's Office: https://www.scp-ks.org/en/specialist-prosecutors-office
   - Ombudsperson of the Specialist Chambers: https://www.scp-ks.org/en/ombudsperson (separate from Kosovo's national Ombudsperson)
 - **International Court of Justice, Kosovo advisory opinion**: https://www.icj-cij.org/case/141
+- **UN Security Council Report, Kosovo page**: https://www.securitycouncilreport.org/kosovo/ † (independent organization that tracks the Council)
 
 ## 8. Official Kosovo institutions
 
@@ -100,24 +111,45 @@ Not local NGOs. The foundations and IRI/NDI come from particular political or na
 - **President**: https://president-ksgov.net
 - **Prime Minister's Office**: https://kryeministri.rks-gov.net
 - **Ministry of Foreign Affairs and Diaspora**: https://mfa-ks.net
+  - List of recognitions: https://mfa-ks.net/lista-e-njohjeve/
 - **Constitutional Court**: https://gjk-ks.org
 - **Central Election Commission**: https://kqz-ks.org †
 - **Agency of Statistics**: https://ask.rks-gov.net
 - **National Audit Office**: https://zka-rks.org
 - **Agency for Prevention of Corruption**: https://apk-rks.net
+- **Judicial Council**: https://www.gjyqesori-rks.org
+- **Prosecutorial system**: https://prokuroria-rks.org
+- **Ministry of Justice**: https://md.rks-gov.net
+- **Ministry of Finance**: https://mf.rks-gov.net
+- **Information and Privacy Agency**: https://aip.rks-gov.net
+- **Public consultation platform**: https://konsultimet.rks-gov.net (draft laws open for comment)
+- **Central Bank**: https://bqk-kos.org †
 - **Ombudsperson Institution (Avokati i Popullit)**: https://oik-rks.org/en/ (human rights complaints and oversight)
   - Reports: https://oik-rks.org/en/reports/
 
-## 9. News media
+## 9. Serbian government position
+
+Serbia does not recognise Kosovo's independence. Cite these for Belgrade's position, and attribute it.
+
+- **Ministry of Foreign Affairs of Serbia**: https://www.mfa.gov.rs/en
+- **Government of Serbia**: https://www.srbija.gov.rs
+
+## 10. News media
 
 - **BIRN**: https://birn.eu.com (investigative network)
 - **Balkan Insight**: https://balkaninsight.com (regional news, English)
 - **Prishtina Insight**: https://prishtinainsight.com (Kosovo news, English)
+- **European Western Balkans**: https://europeanwesternbalkans.com (EU integration, English)
+- **OBC Transeuropa**: https://www.balcanicaucaso.org/en/ (regional analysis)
+- **JusticeInfo**: https://www.justiceinfo.net (war crimes trials)
 - **Kosovo 2.0**: https://kosovotwopointzero.com (long-form journalism)
 - **Radio Evropa e Lirë**: https://www.evropaelire.org (Albanian service of RFE/RL, US-funded)
 - **RTK Live**: https://www.rtklive.com (public broadcaster)
 - **Koha**: https://www.koha.net † (daily news)
 - **Telegrafi**: https://telegrafi.com (news portal, Albanian)
+- **KosovaPress**: https://kosovapress.com (news agency)
+- **Reporteri**: https://reporteri.net (news portal)
+- **Nacionale**: https://www.nacionale.com/en † (news portal)
 - **KoSSev**: https://kossev.info † (Kosovo Serb news portal)
 - **Kosovo Online**: https://www.kosovo-online.com † (Serbian-language and English news)
 - **Reuters**: https://www.reuters.com † (international news agency)
