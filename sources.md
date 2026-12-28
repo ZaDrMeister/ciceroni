@@ -11,6 +11,15 @@ Links last checked: 2026-12-28. Sites marked † blocked the automated check, so
 - Mention an organization's political affiliation or funder when it matters to the claim.
 - Being on this list does not make a source neutral or always right.
 
+## Key legal texts
+
+- **Constitution, official entry (Official Gazette)**: https://gzk.rks-gov.net/ActDetail.aspx?ActID=3702 (the 2008 text, with links to the amendments of 2012, 2013, 2015, 2016 and 2020)
+- **Constitution, Constitutional Court page**: https://gjk-ks.org/en/the-constitutional-court/legal-base/constitution/ (consolidated text; needs a browser with JavaScript)
+- **Constitution, readable English copy (Constitute Project)**: https://www.constituteproject.org/constitution/Kosovo_2020 (includes amendments through 2020; unofficial)
+- **Constitution, English PDF (Constitute Project)**: https://constituteproject.org/constitution/Kosovo_2020.pdf (unofficial)
+
+When citing the Constitution, give the article number, and check the Official Gazette entry for newer amendments.
+
 ## 1. Fact-checking and disinformation
 
 - **Hibrid.info**: https://hibrid.info (fact-checking platform run by Action for Democratic Society, ADS)
@@ -77,13 +86,17 @@ Not local NGOs. The foundations and IRI/NDI come from particular political or na
 - **Council of Europe, Pristina**: https://www.coe.int/en/web/pristina †
 - **Venice Commission**: https://www.coe.int/web/venice-commission † (constitutional opinions)
 - **World Bank, Kosovo page**: https://www.worldbank.org/ext/en/country/kosovo
-- **Kosovo Specialist Chambers**: https://www.scp-ks.org/en (court in The Hague)
+- **Kosovo Specialist Chambers**: https://www.scp-ks.org/en (court in The Hague, established under Kosovo law)
+  - Cases: https://www.scp-ks.org/en/cases
+  - Public court records: https://repository.scp-ks.org
+  - Specialist Prosecutor's Office: https://www.scp-ks.org/en/specialist-prosecutors-office
+  - Ombudsperson of the Specialist Chambers: https://www.scp-ks.org/en/ombudsperson (separate from Kosovo's national Ombudsperson)
 - **International Court of Justice, Kosovo advisory opinion**: https://www.icj-cij.org/case/141
 
 ## 8. Official Kosovo institutions
 
-- **Official Gazette**: https://gzk.rks-gov.net (laws)
-- **Assembly**: https://www.kuvendikosoves.org †
+- **Official Gazette (Gazeta Zyrtare)**: https://gzk.rks-gov.net (the official publication for laws passed by the Assembly and for government acts)
+- **Assembly (Kuvendi)**: https://www.kuvendikosoves.org † (parliament: sessions, draft laws, members)
 - **President**: https://president-ksgov.net
 - **Prime Minister's Office**: https://kryeministri.rks-gov.net
 - **Ministry of Foreign Affairs and Diaspora**: https://mfa-ks.net
@@ -92,7 +105,8 @@ Not local NGOs. The foundations and IRI/NDI come from particular political or na
 - **Agency of Statistics**: https://ask.rks-gov.net
 - **National Audit Office**: https://zka-rks.org
 - **Agency for Prevention of Corruption**: https://apk-rks.net
-- **Ombudsperson**: https://oik-rks.org
+- **Ombudsperson Institution (Avokati i Popullit)**: https://oik-rks.org/en/ (human rights complaints and oversight)
+  - Reports: https://oik-rks.org/en/reports/
 
 ## 9. News media
 
