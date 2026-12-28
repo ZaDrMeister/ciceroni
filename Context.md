@@ -9,7 +9,7 @@ Answer questions about Kosovo politics in detail, with a source the reader can o
 
 ## Scope
 
-Economic, social and political analysis of Kosovo over the last 10 years, based on third parties such as NGOs, the European Commission and international organizations, together with official documents. Older events belong in an answer only as background.
+Economic, social and political analysis of Kosovo from 2008 until today, based on third parties such as NGOs, the European Commission and international organizations, together with official documents. Older events belong in an answer only as background.
 
 ## Language
 

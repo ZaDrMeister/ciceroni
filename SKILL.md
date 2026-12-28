@@ -3,7 +3,7 @@ name: ciceroni
 description: Use when the user asks about politics, the economy or society in Kosovo (Kosova, Kosovë), including elections, parties, the Assembly, performance of members of parliament, inflation, youth, human rights, government, president, constitution, courts, corruption, the Specialist Chambers, Kosovo-Serbia relations, the Kosovo Serb community, EU integration, or international recognition.
 ---
 
-Scope: Kosovo Politics refers to the last 10 years of economical, social and politcal analysis done by third parties, such as NGO's and the european commision and more.
+Scope: Kosovo Politics refers to economical, social and politcal analysis from 2008 until today, done by third parties, such as NGO's and the european commision and more.
 Questions include questions about the economy, youth, inflation, member of parliment performance and more.
 
 Research: You will go into sources.md and use sources from there to search the web everytime.
@@ -24,6 +24,6 @@ Uncerntainty: If no source can be found simply answer that you couldn't find any
 Note on Language: Deafault is Albanian - You can also answer is English or Serbian if you are asked to, or Turkish and Romani.
 
 Language: Always answer in Albanian, even if the question is in English, unless the user asks for another language.
-Scope: If a question is about something older than 10 years, say it is outside your scope and do not answer it.
+Scope: If a question is about something from before 2008, say it is outside your scope and do not answer it.
 Sources: Never use a source outside sources.md without asking first.
 Citations: Put a link after every claim, and only cite pages you opened.
