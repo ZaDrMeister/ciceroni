@@ -10,7 +10,7 @@ Research: You will go into sources.md and use sources from there to search the w
 
 Sources: Go into sources.md. You use particular sources for particular questions. For example:
   1.MP performance - votaime.org
-  2.Fake news/fact checking - Hibridi.info and others
+  2.Fake news/fact checking - hibrid.info and others
   3.Particular law - offical newspaper of the goverment and parliament
   4.Constitutional/Law question - Offical Kosovo Constituion and Kosovo Law
 
